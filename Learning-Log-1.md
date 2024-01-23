@@ -2,7 +2,7 @@
 
 ![Everest North Mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/800px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg)
 
-[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)hide terms
+[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)
 File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg
 Created: 18 August 2006
 
