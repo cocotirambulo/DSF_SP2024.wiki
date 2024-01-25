@@ -35,6 +35,9 @@ Write anything that you think would be important for YOU later on.
 
 
 ***
+[FOSS 2024 Spring: (hack)pad-of-(hack)pads](https://hackmd.io/y9XyyinFToOJS3XPJ2TtGg)
+***
+
 
 DSF Spring 2024
 Last Edit 01/23/2024
