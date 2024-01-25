@@ -39,6 +39,7 @@ Links:
 [FOSS 2024 Spring: (hack)pad-of-(hack)pads](https://hackmd.io/y9XyyinFToOJS3XPJ2TtGg)
 [Foundational Open Science Skills (FOSS) Lesson 1: Intro to Open Science](https://hackmd.io/3uTnVJYvSJijMYx9W7dB4w?view)
 [MarkDown Guide](https://www.markdownguide.org/basic-syntax/)
+[foss-ref-hub gitbhub](https://github.com/CyVerse-learning-materials/foss-reference-hub)
 ***
 
 
