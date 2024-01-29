@@ -23,12 +23,15 @@ Here is how the **rose/bud/thorn** learning model works:
 
 ### Rose:
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+* A noteworthy aspect from the last FOSS session was witnessing the diverse range of disciplines (e.g., landscape architecture) represented among the students in the course. Additionally, I found it fascinating to learn about and witness Hackpads in action.
 
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+* From the FOSS overview, I am eager to explore in greater detail the proper methods for documentation and the utilization of more open-source software. Furthermore, I'm excited about identifying opportunities for collaboration with my peers engaged in clinical research.
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+* It would be beneficial to have more clarity on the Capstone project and looking forward to seeing previous Capstone projects posted. 
 
 ### Additional thought:
 Write anything that you think would be important for YOU later on.
@@ -36,6 +39,7 @@ Write anything that you think would be important for YOU later on.
 
 ***
 Links: 
+
 [FOSS 2024 Spring: (hack)pad-of-(hack)pads](https://hackmd.io/y9XyyinFToOJS3XPJ2TtGg)
 [Foundational Open Science Skills (FOSS) Lesson 1: Intro to Open Science](https://hackmd.io/3uTnVJYvSJijMYx9W7dB4w?view)
 [MarkDown Guide](https://www.markdownguide.org/basic-syntax/)
