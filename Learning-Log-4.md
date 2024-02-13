@@ -3,3 +3,4 @@ Links:
 * [Low Code](https://colab.research.google.com/github/clizarraga-UAD7/Notebooks/blob/main/IntroLowCodeEDA.ipynb#scrollTo=kQXJZDKK_DI8)
 * [FOSS Reference Hub](https://github.com/CyVerse-learning-materials/foss-reference-hub)
 * [Statistics Overview](https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference)
+* [Data Science Learning Resources]( https://github.com/ua-data7/LearningResources/wiki)
