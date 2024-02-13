@@ -1,3 +1,4 @@
 Links:
 * [UArizona DataLab Github](https://ua-datalab.github.io/)
 * [Low Code](https://colab.research.google.com/github/clizarraga-UAD7/Notebooks/blob/main/IntroLowCodeEDA.ipynb#scrollTo=kQXJZDKK_DI8)
+* [FOSS Reference Hub](https://github.com/CyVerse-learning-materials/foss-reference-hub)
