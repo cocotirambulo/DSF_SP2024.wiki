@@ -1,3 +1,4 @@
+Reproducibility II: Containers[¶](https://foss.cyverse.org/07_reproducibility_ii/#reproducibility-ii-containers)
 
 Rose:
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
